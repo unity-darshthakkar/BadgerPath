@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Expo and build outputs
+.expo/
+dist/
+web-build/
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Android generated files and credentials
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+*.jks
+*.keystore
+
+# iOS
+/ios
+
+# System files
+.DS_Store
+Thumbs.db
